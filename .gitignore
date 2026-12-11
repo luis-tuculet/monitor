@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Bases de datos locales SQLite
+web_app/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Credenciales y secretos locales
+credentials.json
+token.json
+service_account.json
+.env
+web_app/.env
+.streamlit/secrets.toml
+web_app/.streamlit/secrets.toml
+
+# Logs y temporales
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
